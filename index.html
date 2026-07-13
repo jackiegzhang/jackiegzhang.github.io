@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Personal website for Jacqueline Zhang, software engineer."
+    >
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <title>Jacqueline Zhang</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800;900&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Jacqueline Zhang home">
+        <img class="brand-logo" src="assets/logo.svg" alt="" aria-hidden="true">
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Toggle navigation</span>
+        <img class="nav-toggle-icon" src="assets/external-favicons/hamburger-menu.svg" alt="" aria-hidden="true">
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
+        <a class="active" href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="patents.html">Patents</a>
+        <a href="resume.html">Resume</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Hi there 👋, my name is</p>
+          <h1>Jacqueline Zhang</h1>
+          <p class="hero-text">
+            Software engineer working on machine learning systems, search,
+            agents, and product infrastructure.
+          </p>
+          <div class="hero-actions" aria-label="Primary actions">
+            <a class="button primary" href="about.html">About me</a>
+            <a class="button secondary" href="resume.html">View resume</a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-label="Hand-drawn portrait of Jacqueline">
+          <img src="assets/me.png" alt="A hand-drawn portrait of Jacqueline Zhang">
+        </div>
+      </section>
+
+      <section class="section-band">
+        <div class="section-heading">
+          <p class="eyebrow">Snapshot</p>
+          <h2>Explore</h2>
+        </div>
+        <div class="feature-grid">
+          <a class="feature-card" href="about.html">
+            <span class="feature-kicker">About</span>
+            <h3>Background and interests</h3>
+            <p>Learn more about my career path, the problems I care about, and my personal interests.</p>
+          </a>
+          <a class="feature-card" href="patents.html">
+            <span class="feature-kicker">Patents</span>
+            <h3>Invention portfolio</h3>
+            <p>Take a look at my patent portfolio, focusing on the intersection of search, AI agents, and generative systems.</p>
+          </a>
+          <a class="feature-card" href="resume.html">
+            <span class="feature-kicker">Resume</span>
+            <h3>Experience at a glance</h3>
+            <p>See a concise overview of my background, technical strengths, and recent professional experience.</p>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> Jacqueline Zhang</p>
+      <div class="footer-links">
+        <a href="mailto:jackiegzhang@gmail.com"><img class="footer-nav-icon" src="assets/external-favicons/email.svg" alt="Email"></a>
+        <a href="https://github.com/jackiegzhang"><img class="footer-nav-icon" src="assets/external-favicons/github.svg" alt="GitHub"></a>
+        <a href="https://www.linkedin.com/in/jacquelinegezhang/"><img class="footer-nav-icon" src="assets/external-favicons/linkedin.svg" alt="LinkedIn"></a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

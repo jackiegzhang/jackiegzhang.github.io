@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Resume for Jacqueline Zhang.">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <title>Resume | Jacqueline Zhang</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Jacqueline Zhang home">
+        <img class="brand-logo" src="assets/logo.svg" alt="" aria-hidden="true">
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Toggle navigation</span>
+        <img class="nav-toggle-icon" src="assets/external-favicons/hamburger-menu.svg" alt="" aria-hidden="true">
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="patents.html">Patents</a>
+        <a class="active" href="resume.html">Resume</a>
+      </nav>
+    </header>
+
+    <main class="page-shell">
+      <section class="resume-hero">
+        <div>
+          <h1>Resume</h1>
+        </div>
+        <a class="button primary" href="assets/resume.pdf" aria-label="Download resume PDF">Download PDF</a>
+      </section>
+
+      <section class="resume-layout">
+        <div class="content-main">
+          <h2>Experience</h2>
+          <section class="company-group" aria-labelledby="atlassian-heading">
+            <div class="company-header">
+              <div>
+                <h3 id="atlassian-heading">Atlassian</h3>
+              </div>
+              <span>May 2020 - Present</span>
+            </div>
+
+            <article class="role-entry">
+              <div class="role-heading">
+                <h4>Senior Machine Learning Systems Engineer</h4>
+                <span>Oct 2024 - Present</span>
+              </div>
+              <ul>
+                <li>Evolved Rovo Chat's execution layer across 3 orchestrator generations, improving success rate by 12%.</li>
+                <li>Currently building Marathon to dynamically generate and run Python code in secure sandboxes.</li>
+                <li>Tech led Rovo Chat's third-party integration framework, designed the core architectural pattern, and launched 7+ integrations including Google Drive and SharePoint.</li>
+                <li>Drove an 834% MAU increase for integrations, from 15K to 146K.</li>
+                <li>Optimized Rovo Chat action execution frameworks, improving agent action trigger and success rates by more than 7.4% while scaling available tools and actions from 8 to 20.</li>
+                <li>Led end-to-end architecture for Rovo Search Bookmarks, enabling administrative pinning of authoritative links for common search terms.</li>
+              </ul>
+            </article>
+
+            <article class="role-entry">
+              <div class="role-heading">
+                <h4>Software Engineer (P40)</h4>
+                <span>Apr 2022 - Oct 2024</span>
+              </div>
+              <ul>
+                <li>Engineered a query intent detection system using heuristic approaches and ML models, expanding smart knowledge card and search answer coverage by more than 10%.</li>
+                <li>Developed backend and ML infrastructure for Rovo Smart Answers in Search, serving more than 1M MAU with LLMs, custom ML models, and prompt engineering.</li>
+                <li>Scaled the AI Definitions feature across Rovo to more than 550K MAU by building core NLP infrastructure to extract and generate definitions for unfamiliar terms.</li>
+                <li>Led spelling correction architecture and algorithmic experimentation, improving search success rate by 4%.</li>
+                <li>Reduced noisy service alerts by 12% and authored 5+ critical runbooks to streamline incident response.</li>
+              </ul>
+            </article>
+
+            <article class="role-entry">
+              <div class="role-heading">
+                <h4>Software Engineer (P30)</h4>
+                <span>Feb 2021 - Apr 2022</span>
+              </div>
+              <ul>
+                <li>Enhanced Confluence search relevance by more than 3% through feature boosting based on page metadata, keyword density, and page rank.</li>
+                <li>Built a search experimentation pipeline and debugging tools, accelerating the team's hypothesis validation velocity.</li>
+              </ul>
+            </article>
+
+            <article class="role-entry">
+              <div class="role-heading">
+                <h4>Software Engineering Intern</h4>
+                <span>May 2020 - Aug 2020</span>
+              </div>
+              <ul>
+                <li>Automated compliance data collection for the Continuous Control Monitoring program by designing JSON schemas to standardize baseline compliance metrics.</li>
+              </ul>
+            </article>
+          </section>
+
+          <section class="company-group" aria-labelledby="looker-heading">
+            <div class="company-header">
+              <div>
+                <h3 id="looker-heading">Looker</h3>
+                <p>Acquired by Google</p>
+              </div>
+              <span>Jun 2019 - Aug 2019</span>
+            </div>
+
+            <article class="role-entry">
+              <div class="role-heading">
+                <h4>Software Engineering Intern</h4>
+                <span>Jun 2019 - Aug 2019</span>
+              </div>
+              <ul>
+                <li>Designed and developed a new interactive API reference documentation page with TypeScript and React, enabling more than 100 developers to learn about and try the Looker API.</li>
+              </ul>
+            </article>
+          </section>
+
+          <h2>Education</h2>
+          <article class="resume-entry compact-entry">
+            <div>
+              <h3>University of California, Berkeley</h3>
+              <p>B.A. in Computer Science</p>
+            </div>
+            <span>Aug 2017 - Dec 2020</span>
+          </article>
+        </div>
+
+        <aside class="sidebar-panel">
+          <h2>Skills</h2>
+          <h3>Languages</h3>
+          <div class="tag-list">
+            <span>Java</span>
+            <span>Python</span>
+            <span>SQL</span>
+            <span>Kotlin</span>
+            <span>HTML/CSS</span>
+            <span>JavaScript</span>
+            <span>React</span>
+            <span>TypeScript</span>
+            <span>C</span>
+            <span>C++</span>
+          </div>
+
+          <h3>Areas</h3>
+          <div class="tag-list">
+            <span>Machine learning</span>
+            <span>Artificial intelligence</span>
+            <span>LLMs</span>
+            <span>Prompt engineering</span>
+            <span>Search relevance</span>
+            <span>Query intent detection</span>
+            <span>NLP</span>
+          </div>
+
+          <h3>Infrastructure and tools</h3>
+          <div class="tag-list">
+            <span>AWS</span>
+            <span>ML pipelines</span>
+            <span>CI/CD</span>
+            <span>Distributed systems</span>
+          </div>
+
+          <h2>Patents</h2>
+          <div class="mini-list">
+            <article>
+              <h3>Content Collaboration Platform with Generative Answer Interface</h3>
+              <p>US 2025/0110975 A1 · Published Apr 3, 2025</p>
+            </article>
+            <article>
+              <h3>Generative Services for Content Search and Chat Interfaces in a Collaborative Platform</h3>
+              <p>US 2026/0087456 A1 · Published Mar 26, 2026</p>
+            </article>
+            <article>
+              <h3>Generative Service Having an Automated Assistant Service Answer-Generation Framework</h3>
+              <p>Application 19/344,464 · Filed Oct 17, 2025</p>
+            </article>
+            <article>
+              <h3>Hybrid Orchestration Framework for Dynamic Query Routing in Multi-Agent Systems</h3>
+              <p>Application 19/436,250 · Filed Dec 30, 2025</p>
+            </article>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> Jacqueline Zhang</p>
+      <div class="footer-links">
+        <a href="mailto:jackiegzhang@gmail.com"><img class="footer-nav-icon" src="assets/external-favicons/email.svg" alt="Email"></a>
+        <a href="https://github.com/jackiegzhang"><img class="footer-nav-icon" src="assets/external-favicons/github.svg" alt="GitHub"></a>
+        <a href="https://www.linkedin.com/in/jacquelinegezhang/"><img class="footer-nav-icon" src="assets/external-favicons/linkedin.svg" alt="LinkedIn"></a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

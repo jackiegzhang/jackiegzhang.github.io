@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="About Jacqueline Zhang.">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <title>About | Jacqueline Zhang</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Jacqueline Zhang home">
+        <img class="brand-logo" src="assets/logo.svg" alt="" aria-hidden="true">
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Toggle navigation</span>
+        <img class="nav-toggle-icon" src="assets/external-favicons/hamburger-menu.svg" alt="" aria-hidden="true">
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a class="active" href="about.html">About</a>
+        <a href="patents.html">Patents</a>
+        <a href="resume.html">Resume</a>
+      </nav>
+    </header>
+
+    <main class="page-shell">
+      <section class="page-hero">
+        <h1>— Hello!</h1>
+        <p>
+          I’m a software engineer who enjoys building practical systems at the
+          intersection of search, AI, and product experience.
+        </p>
+      </section>
+
+      <section class="about-layout">
+        <div class="about-copy">
+          <h2>My story</h2>
+          <p>
+            I’m currently a <b>Senior Machine Learning Systems Engineer</b> at <b>Atlassian</b>,
+            where I build the infrastructure behind Rovo Search, Rovo Chat, and
+            other agentic experiences that help people get work done faster.
+          </p>
+          <p>
+            My work has ranged from shaping execution layers for AI assistants to
+            designing integration patterns that make new capabilities feel natural,
+            reliable, and useful. I’ve also spent time on search relevance,
+            answer generation, and the kinds of systems that quietly make a
+            product feel smarter over time.
+          </p>
+          <p>
+            Before that, I studied <b>Computer Science</b> at <b>UC Berkeley</b> and interned at
+            <b>Looker</b>, which gave me a strong foundation in thoughtful product
+            engineering and the importance of making complex tools feel clear and
+            approachable. Over time, my curiosity has evolved from building
+            features to shaping the architecture behind experiences people can
+            genuinely trust and enjoy using.
+          </p>
+
+          <h2>What I value</h2>
+          <div class="value-pills" aria-label="Core values">
+            <span>Product thinking</span>
+            <span>Thoughtful systems</span>
+            <span>Clear collaboration</span>
+            <span>Curiosity</span>
+            <span>Practical creativity</span>
+            <span>Human-centered design</span>
+          </div>
+        </div>
+
+        <div class="about-photo-card">
+          <img src="assets/photos/IMG_0823.jpg" alt="Jacqueline Zhang">
+        </div>
+      </section>
+
+      <section class="about-personal-section">
+        <h2>Outside of work</h2>
+        <p>
+          When I’m not building or thinking about products, I’m usually spending
+          time with my poochon Benji, drawing or taking photos, trying out new
+          local food and drink spots, traveling, exercising at the gym or on
+          hikes, tending to my houseplants, or getting absorbed in a sudoku
+          puzzle or a jigsaw puzzle.
+        </p>
+
+        <div class="photo-carousel" aria-label="Photo gallery preview">
+          <div class="photo-carousel-controls">
+            <button class="photo-carousel-button" type="button" data-direction="prev" aria-label="View previous item">←</button>
+            <button class="photo-carousel-button" type="button" data-direction="next" aria-label="View next item">→</button>
+          </div>
+          <div class="photo-carousel-track">
+            <div class="photo-carousel-card is-active">
+              <img src="assets/photos/benji.jpeg" alt="Benji">
+              <span class="photo-carousel-label">Benji</span>
+              <p>My favorite little co-pilot for walks, naps, and everyday adventures.</p>
+            </div>
+            <div class="photo-carousel-card is-active">
+              <img src="assets/photos/yelp.JPG" alt="Food and drink outing">
+              <span class="photo-carousel-label">Food &amp; travel</span>
+              <p>Always up for a new café, a weekend trip, or a memorable meal.</p>
+            </div>
+            <div class="photo-carousel-card is-active">
+              <img src="assets/photos/houseplants.JPG" alt="Houseplants">
+              <span class="photo-carousel-label">Houseplants</span>
+              <p>My growing collection of leafy companions and little pockets of calm.</p>
+            </div>
+            <div class="photo-carousel-card">
+              <img src="assets/photos/travel.JPG" alt="Travel photo">
+              <span class="photo-carousel-label">Travel</span>
+              <p>Finding inspiration in new places and making room for a little adventure.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> Jacqueline Zhang</p>
+      <div class="footer-links">
+        <a href="mailto:jackiegzhang@gmail.com"><img class="footer-nav-icon" src="assets/external-favicons/email.svg" alt="Email"></a>
+        <a href="https://github.com/jackiegzhang"><img class="footer-nav-icon" src="assets/external-favicons/github.svg" alt="GitHub"></a>
+        <a href="https://www.linkedin.com/in/jacquelinegezhang/"><img class="footer-nav-icon" src="assets/external-favicons/linkedin.svg" alt="LinkedIn"></a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

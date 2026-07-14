@@ -44,6 +44,7 @@ a {
   margin: 0;
   padding: 18px max(20px, calc((100% - 1120px) / 2));
   border-bottom: 1px solid transparent;
+  -webkit-backdrop-filter: blur(18px); /* Safari support */
   backdrop-filter: blur(18px);
   transition:
     background-color 180ms ease,
@@ -93,6 +94,8 @@ a {
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.72);
   transition: opacity 180ms ease, transform 180ms ease;
+  -webkit-backdrop-filter: blur(20px); /* Safari support */
+  backdrop-filter: blur(20px);
 }
 
 .site-nav a {
@@ -258,15 +261,16 @@ h4 {
   min-height: 42px;
   align-items: center;
   justify-content: center;
+  flex-shrink: 0;
   border: 0;
   border-radius: 0;
   padding: 8px 10px;
-  flex-shrink: 0;
   overflow: visible;
   font-weight: 800;
   letter-spacing: 0.08em;
   text-decoration: none;
   text-transform: uppercase;
+  margin-right: -0.08em; 
   transition:
     color 180ms ease,
     transform 180ms ease;
@@ -274,14 +278,15 @@ h4 {
 
 .button::before {
   position: absolute;
-  right: 2px;
   bottom: 8px;
   left: 2px;
+  right: 2px;              
   z-index: -1;
   height: 28%;
   border-radius: 999px;
   background: rgba(212, 167, 44, 0.24);
   content: "";
+  
   transform: scaleX(0.82) skewX(-12deg);
   transform-origin: center;
   transition:
@@ -296,15 +301,12 @@ h4 {
 }
 
 .button:hover {
-  transform: translateY(-1px);
+  transform: translateY(-2px);
 }
 
 .button:hover::before {
-  right: -1px;
-  left: -1px;
-  transform: scaleX(1.01) skewX(-6deg);
-  opacity: 1;
-  filter: blur(0);
+  transform: scaleX(1) skewX(-6deg);
+  background: rgba(212, 167, 44, 0.5); 
 }
 
 .button.primary {
@@ -321,6 +323,10 @@ h4 {
 
 .button.secondary::before {
   background: rgba(18, 107, 99, 0.18);
+}
+
+.button.secondary:hover::before {
+  background: rgba(18, 107, 99, 0.35);
 }
 
 .hero-visual {

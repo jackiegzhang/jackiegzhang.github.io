@@ -47,20 +47,36 @@ if (navToggle && siteNav) {
 const carousel = document.querySelector(".photo-carousel");
 
 if (carousel) {
+  const track = carousel.querySelector(".photo-carousel-track");
   const cards = Array.from(carousel.querySelectorAll(".photo-carousel-card"));
   const buttons = Array.from(carousel.querySelectorAll(".photo-carousel-button"));
   let activeIndex = 0;
 
-  const getVisibleCount = () => (window.innerWidth < 700 ? 1 : 3);
+  const getVisibleCount = () => {
+    if (window.innerWidth <= 560) return 1;
+    if (window.innerWidth <= 860) return 2;
+    return 3;
+  };
 
   const updateCarousel = () => {
     const visibleCount = getVisibleCount();
-    const start = activeIndex;
-    cards.forEach((card, index) => {
-      const isVisible = index >= start && index < start + visibleCount;
-      card.classList.toggle("is-active", isVisible);
-    });
+    
+    // 1. Boundary Safety Caps
+    if (activeIndex < 0) activeIndex = 0;
+    if (activeIndex > cards.length - visibleCount) {
+      activeIndex = Math.max(0, cards.length - visibleCount);
+    }
 
+    // 2. Slide Math (Applies to ALL cards, don't toggle visibility classes here!)
+    if (cards.length > 0 && track) {
+      const cardWidth = cards[0].getBoundingClientRect().width;
+      const gap = 14; 
+      const amountToSlide = activeIndex * (cardWidth + gap);
+      
+      track.style.transform = `translateX(-${amountToSlide}px)`;
+    }
+
+    // 3. Arrow Disabling Logic
     const hasMoreNext = activeIndex + visibleCount < cards.length;
     const hasMorePrev = activeIndex > 0;
 
@@ -77,37 +93,16 @@ if (carousel) {
       if (button.disabled) return;
 
       const direction = button.dataset.direction === "next" ? 1 : -1;
-      const visibleCount = getVisibleCount();
-      activeIndex = (activeIndex + direction + cards.length) % cards.length;
-
-      if (window.innerWidth < 700) {
-        activeIndex = (activeIndex + cards.length) % cards.length;
-      } else {
-        activeIndex = Math.max(0, Math.min(activeIndex, cards.length - visibleCount));
-      }
+      activeIndex += direction;
 
       updateCarousel();
     });
   });
 
+  // Keep sliding calculations mathematically sound if user rotates/resizes viewport
   window.addEventListener("resize", () => {
     updateCarousel();
   });
 
   updateCarousel();
-}
-
-if (siteHeader) {
-  const updateHeader = () => {
-    const shouldCollapse = window.scrollY > 56;
-    siteHeader.classList.toggle("scrolled", shouldCollapse);
-
-    if (!shouldCollapse && siteNav && navToggle) {
-      siteNav.classList.remove("open");
-      navToggle.setAttribute("aria-expanded", "false");
-    }
-  };
-
-  updateHeader();
-  window.addEventListener("scroll", updateHeader, { passive: true });
 }

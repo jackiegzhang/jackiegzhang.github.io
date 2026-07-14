@@ -1,3 +1,7 @@
+$(window).on("load",function(){
+    $(".spinner-wrapper").fadeOut("slow");
+});
+
 const year = document.querySelector("#year");
 const siteHeader = document.querySelector(".site-header");
 const navToggle = document.querySelector(".nav-toggle");

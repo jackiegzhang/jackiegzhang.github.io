@@ -9,4 +9,6 @@ Personal website for Jacqueline Zhang.
 - `patents.html` - patent and invention portfolio
 - `resume.html` - resume timeline and skills
 
-This site is intentionally static so it can be served directly by GitHub Pages.
+## How to run locally
+Run locally by using this command: `npx http-server -c-1 --ext html`
+This will launch the website at `http://127.0.0.1:8080`.

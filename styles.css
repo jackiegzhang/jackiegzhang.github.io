@@ -276,12 +276,17 @@ h4 {
     transform 180ms ease;
 }
 
+.button * {
+  position: relative;
+  z-index: 2;
+}
+
 .button::before {
   position: absolute;
   bottom: 8px;
   left: 2px;
   right: 2px;              
-  z-index: -1;
+  z-index: 1;
   height: 28%;
   border-radius: 999px;
   background: rgba(212, 167, 44, 0.24);

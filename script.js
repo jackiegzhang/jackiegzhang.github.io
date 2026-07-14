@@ -10,6 +10,16 @@ if (year) {
 if (navToggle && siteNav) {
   const toggleIcon = navToggle.querySelector(".nav-toggle-icon");
 
+  // Helper function to force the menu closed
+  const closeMenu = () => {
+    siteNav.classList.remove("open");
+    navToggle.setAttribute("aria-expanded", "false");
+    if (toggleIcon) {
+      toggleIcon.src = "assets/external-favicons/hamburger-menu.svg";
+      toggleIcon.style.transform = "rotate(0deg)";
+    }
+  };
+
   navToggle.addEventListener("click", () => {
     const isOpen = siteNav.classList.toggle("open");
     navToggle.setAttribute("aria-expanded", String(isOpen));
@@ -19,6 +29,17 @@ if (navToggle && siteNav) {
         ? "assets/external-favicons/chevron-right.svg"
         : "assets/external-favicons/hamburger-menu.svg";
       toggleIcon.style.transform = isOpen ? "rotate(90deg)" : "rotate(0deg)";
+    }
+  });
+
+  // Listen for scrolling to handle state resets
+  window.addEventListener("scroll", () => {
+    if (window.scrollY > 50) {
+      siteHeader.classList.add("scrolled");
+    } else {
+      siteHeader.classList.remove("scrolled");
+      // When the user scrolls back to the very top, force close the mobile state
+      closeMenu();
     }
   });
 }

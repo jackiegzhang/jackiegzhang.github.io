@@ -261,6 +261,7 @@ h4 {
   border: 0;
   border-radius: 0;
   padding: 8px 10px;
+  flex-shrink: 0;
   overflow: visible;
   font-weight: 800;
   letter-spacing: 0.08em;
@@ -1027,12 +1028,15 @@ h4 {
 }
 
 @media (max-width: 560px) {
-  .site-header,
   .hero,
   .section-band,
   .page-shell,
   .site-footer {
     width: min(100% - 28px, 1120px);
+  }
+
+  .site-header {
+    width: 100%;
   }
 
   h1 {

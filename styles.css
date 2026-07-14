@@ -287,7 +287,8 @@ h4 {
   background: rgba(212, 167, 44, 0.24);
   content: "";
   
-  transform: scaleX(0.82) skewX(-12deg);
+  -webkit-transform: scaleX(0.82) skewX(-12deg) translateZ(0);
+  transform: scaleX(0.82) skewX(-12deg) translateZ(0);
   transform-origin: center;
   transition:
     background-color 180ms ease,
@@ -305,7 +306,8 @@ h4 {
 }
 
 .button:hover::before {
-  transform: scaleX(1) skewX(-6deg);
+  -webkit-transform: scaleX(1) skewX(-6deg) translateZ(0);
+  transform: scaleX(1) skewX(-6deg) translateZ(0);
   background: rgba(212, 167, 44, 0.5); 
 }
 
